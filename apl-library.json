@@ -2,7 +2,7 @@
   "name": "freesasa",
   "package": "freesasa",
   "version": "1.0.0",
-  "title": "مكتبة freesasa — مكتبة freesasa للغة APL للغة APL",
+  "title": "مكتبة freesasa للغة APL",
   "description": "مكتبة freesasa للغة APL. كلمات عربية للغة APL تلف حزمة freesasa.",
   "entry": "freesasa_funcs.py",
   "license": "PSF-2.0",
