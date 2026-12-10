@@ -1,20 +1,20 @@
 {
-  "name": "freesasa",
-  "package": "freesasa",
-  "version": "1.0.0",
-  "title": "مكتبة freesasa للغة APL",
-  "description": "مكتبة freesasa للغة APL. كلمات عربية للغة APL تلف حزمة freesasa.",
-  "entry": "freesasa_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "freesasa"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "freesasa"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-freesasa"
+ "name": "freesasa",
+ "package": "freesasa",
+ "version": "1.0.0",
+ "title": "مكتبة freesasa للغة APL",
+ "description": "حساب مساحات سطح البروتينات المكشوفة للمذيب بأسماء عربية: نصف قطر المسبار والخوارزمية.",
+ "entry": "freesasa_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "freesasa"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "freesasa"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-freesasa"
 }
